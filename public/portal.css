@@ -1,0 +1,25 @@
+@font-face{font-family:Roboto;src:url('/Roboto.ttf');font-weight:100 900;font-display:swap}
+body{font-family:Roboto,sans-serif;background:#f4f6f5;color:#343a40}
+.container{max-width:1090px}
+.brand{font-size:clamp(20px,4vw,27px);font-weight:700;color:#343a40;text-decoration:none;letter-spacing:-.7px}
+.brand:before{content:'';display:inline-block;width:21px;height:21px;margin-right:10px;border:6px solid #28a745;border-radius:6px 6px 0}
+a{color:#176935}
+h1{font-size:clamp(28px,6vw,36px);font-weight:700}
+h2,h3{font-weight:600;font-size:24px}h3{font-size:18px}
+.panel,.hero{padding:clamp(20px,4vw,38px);border-radius:20px;overflow-wrap:anywhere}
+.panel{background:white;border:1px solid #dee4df;box-shadow:0 10px 24px #343a4008}
+.hero{background:linear-gradient(0deg,#101d19f5,transparent 85%),url('/hall.jpg') center/cover;color:white;min-height:440px;display:flex;flex-direction:column;justify-content:end}
+.hero p{margin:0;font-size:18px}
+label{display:block;margin-top:16px;font-weight:500}
+.form-control,.form-select{margin-top:5px;border-color:#ced4da;padding:11px}
+.form-control:focus,.form-select:focus{border-color:#28a745;box-shadow:0 0 0 3px #28a74522}
+small{font-size:12px;font-weight:300}
+.btn{border-radius:10px;padding:11px 20px;font-weight:600}
+.btn-primary,.btn-outline-primary:hover,.btn-primary:hover{background:#187838;border-color:#187838;color:white}
+.btn-primary:hover{background:#135f2d}
+.btn-outline-primary{border-color:#187838;color:#187838}
+.choice{cursor:pointer;border:2px solid #ced4da;border-radius:14px;overflow:hidden;margin:0}
+.choice img{width:100%;height:160px;object-fit:cover}
+.choice:has(:checked){background:#effaf2;border-color:#28a745}
+input{accent-color:#187838}
+@media(max-width:767px){.hero{min-height:235px}.choice img{height:110px}.me-2{display:none}}
